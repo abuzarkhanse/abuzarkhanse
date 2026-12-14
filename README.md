@@ -136,7 +136,7 @@ const abuzar = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abuzarkhanse&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&include_all_commits=true&count_private=true&bg_color=0d1117" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=abuzarkhanse&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&bg_color=0d1117" height="170" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abuzarkhanse&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170" alt="Top languages" />
 </p>
 
