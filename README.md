@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/abuzarkhanse">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=640&lines=Software+Engineer+%7C+BS+Software+Engineering+(2026);Full-Stack+Web+%26+Desktop+Applications;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;C%23+%2F+.NET+%E2%80%A2+Python+%E2%80%A2+Secure+Software+Supply+Chains;Turning+real+problems+into+clean%2C+shipped+software" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=700&lines=Software+Engineer+%7C+BS+Software+Engineering+(2026);Full-Stack+Web+%26+Desktop+Applications;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;C%23+%2F+.NET+%E2%80%A2+Python+%E2%80%A2+Supply-Chain+Security;Building+clean%2C+secure%2C+shipped+software" alt="Typing SVG" />
   </a>
 </p>
 
